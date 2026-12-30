@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SNUC Assignments</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="heading">
+      <h1>Assignments <span id="count" aria-label="0 assignments">· 0</span></h1>
+      <button id="scan" type="button" disabled>Refresh</button>
+      <details id="actions">
+        <summary aria-label="More actions" title="More actions">⋯</summary>
+        <div class="menu">
+          <button id="add" type="button" disabled>Scan current class</button>
+          <button id="clear" type="button" disabled>Clear list</button>
+        </div>
+      </details>
+    </div>
+    <p id="status" class="scan-status" role="status">Loading…</p>
+  </header>
+  <main>
+    <label id="class-filter" hidden>Class
+      <select id="course"><option value="">All classes</option></select>
+    </label>
+    <section id="state" class="state" aria-labelledby="state-title" hidden>
+      <h2 id="state-title"></h2>
+      <p id="state-detail"></p>
+      <button id="retry" type="button" class="secondary" hidden>Retry</button>
+      <a id="sign-in" href="https://snuc.digiicampus.com/classroom" target="_blank" rel="noopener noreferrer" hidden>Open Digiicampus ↗</a>
+    </section>
+    <div id="assignments"></div>
+  </main>
+  <div id="undo-panel" class="undo-panel" hidden>
+    <span role="status">Undo available for 5 seconds.</span>
+    <button id="undo" class="secondary" type="button">Undo</button>
+  </div>
+  <footer>
+    <a href="https://snuc.digiicampus.com/classroom" target="_blank" rel="noopener noreferrer">Open Classroom ↗</a>
+  </footer>
+</body>
+</html>

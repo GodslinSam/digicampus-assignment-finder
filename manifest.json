@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "SNUC Assignments",
+  "version": "1.3.1",
+  "minimum_chrome_version": "102",
+  "description": "List assignments across your SNU Chennai Digiicampus classes.",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://snuc.digiicampus.com/*"
+  ],
+  "action": {
+    "default_title": "SNUC Assignments",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/assignments-16.png",
+    "32": "icons/assignments-32.png",
+    "48": "icons/assignments-48.png",
+    "128": "icons/assignments-128.png"
+  }
+}
